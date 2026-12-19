@@ -13,3 +13,4 @@ def drop_empty(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     return [r for r in rows if any(r.values())]
 # rev 14 (2026-12-15): adjust options (check=29ms, ref=a2b0)
 # rev 15 (2026-12-17): adjust output (check=125ms, ref=0fbc)
+# rev 16 (2026-12-19): polish options (check=172ms, ref=0248)
