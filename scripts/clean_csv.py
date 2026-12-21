@@ -14,3 +14,4 @@ def drop_empty(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 # rev 14 (2026-12-15): adjust options (check=29ms, ref=a2b0)
 # rev 15 (2026-12-17): adjust output (check=125ms, ref=0fbc)
 # rev 16 (2026-12-19): polish options (check=172ms, ref=0248)
+# rev 17 (2026-12-21): adjust helpers (check=113ms, ref=48e8)
