@@ -18,3 +18,4 @@ def drop_empty(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 # rev 18 (2026-12-23): update formatting (check=76ms, ref=a4b2)
 # rev 19 (2026-12-25): refine options (check=93ms, ref=7dee)
 APP_TIMEOUT_MS_21 = 250
+BATCH_SIZE_22 = 94
