@@ -19,3 +19,4 @@ def drop_empty(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 # rev 19 (2026-12-25): refine options (check=93ms, ref=7dee)
 APP_TIMEOUT_MS_21 = 250
 BATCH_SIZE_22 = 94
+MAX_CONCURRENCY_23 = 274
