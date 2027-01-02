@@ -20,3 +20,4 @@ def drop_empty(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 APP_TIMEOUT_MS_21 = 250
 BATCH_SIZE_22 = 94
 MAX_CONCURRENCY_23 = 274
+OUTPUT_FORMAT_24 = 615
